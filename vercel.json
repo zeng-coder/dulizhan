@@ -1,0 +1,11 @@
+{
+  "buildCommand": "pnpm --filter storefront build",
+  "installCommand": "pnpm install",
+  "outputDirectory": "apps/storefront/.next",
+  "framework": "nextjs",
+  "git": {
+    "deploymentEnabled": {
+      "feat/buddhist-brand-storefront": true
+    }
+  }
+}
